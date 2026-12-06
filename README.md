@@ -43,7 +43,9 @@ Get-FileHash .\Owlsight-Setup-0.1.0.exe -Algorithm SHA256
 
 **Requirements:** Windows 10 version 1809 or later, or Windows 11 (64-bit). Nothing else to install; the runtime is included.
 
-**Uninstall:** Settings → Apps → Installed apps → Owlsight → Uninstall. Your settings and history stay in `%LOCALAPPDATA%\Owlsight` until you delete that folder.
+**Uninstall:** Settings → Apps → Installed apps → Owlsight → Uninstall. It closes Owlsight and removes the program, its shortcuts and its start-at-sign-in entry, then asks whether to delete your settings and history too (they're in `%LOCALAPPDATA%\Owlsight`).
+
+**Antivirus warning or "Unable to execute file in the temporary directory"?** New, unsigned installers can be blocked by some antivirus products (for example Avast's or AVG's reputation checks) before they build up a track record. The download here is the original if its SHA-256 matches the release notes. A Microsoft Store version, signed by Microsoft, is on the way.
 
 ## Privacy
 
