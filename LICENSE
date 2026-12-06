@@ -1,0 +1,50 @@
+Owlsight End-User Licence
+Copyright (c) 2026 TheOwlStack. All rights reserved.
+
+This licence covers the Owlsight installer and the program it installs, as published by
+TheOwlStack in this repository's releases (together, "Owlsight"), and the documentation and
+images in this repository.
+
+1. Licence to use
+   TheOwlStack grants you a free, non-exclusive, non-transferable licence to download, install
+   and use Owlsight for your personal use on devices you own or control.
+
+2. Restrictions
+   You may not, without TheOwlStack's written permission:
+   a. distribute, publish, sell, rent, lend or sublicense Owlsight, or host it for download
+      anywhere other than this repository;
+   b. modify Owlsight or create derivative works from it;
+   c. reverse engineer, decompile or disassemble Owlsight, except to the extent that applicable
+      law expressly permits this despite this restriction;
+   d. remove or change any copyright notice, trademark or branding in Owlsight;
+   e. use the Owlsight name or the TheOwlStack owl logo for another product or service.
+
+3. Ownership
+   Owlsight is licensed, not sold. TheOwlStack keeps all rights, title and interest in Owlsight,
+   including its source code, which is not published and is not covered by this licence.
+
+4. Third-party components
+   Owlsight includes third-party components under their own licences, listed on its About tab:
+   .NET (MIT), Windows App SDK (Microsoft Software License Terms), Microsoft Edge WebView2 SDK
+   (BSD-style) and JetBrains Mono (SIL Open Font License 1.1). Nothing in this licence restricts
+   the rights those licences give you over those components.
+
+5. Privacy
+   Owlsight keeps the data it collects on your device. It connects to the internet only when you
+   start a network speed test.
+
+6. Termination
+   This licence ends automatically if you break its terms. When it ends, you must stop using
+   Owlsight and uninstall it.
+
+7. No warranty
+   OWLSIGHT IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT
+   NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+   NON-INFRINGEMENT.
+
+8. Limitation of liability
+   TO THE EXTENT PERMITTED BY LAW, IN NO EVENT SHALL TheOwlStack BE LIABLE FOR ANY CLAIM, DAMAGES
+   OR OTHER LIABILITY, INCLUDING LOSS OF DATA, ARISING FROM, OUT OF OR IN CONNECTION WITH OWLSIGHT
+   OR ITS USE.
+
+For permission requests, contact TheOwlStack through https://github.com/theowlstack.
